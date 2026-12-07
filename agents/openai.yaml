@@ -1,0 +1,4 @@
+interface:
+  display_name: "CPU 转 GPU PoW 加速"
+  short_description: "分析 CPU 热点并验证 CUDA 加速，减少旧题与错误解，接入多机统一看板"
+  default_prompt: "使用 $evm-pow-gpu-deploy，按提供的项目、服务器凭证路径、私钥路径、费用限制和停止条件验证并部署已有矿机。"

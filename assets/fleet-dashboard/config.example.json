@@ -1,0 +1,24 @@
+{
+  "project_id": "chain-id:contract-address",
+  "project_name": "PoW NFT",
+  "coin": "COIN",
+  "supply": 10000,
+  "price_limit_label": "按当前项目授权设置",
+  "node_id": "node-1",
+  "status_file": "/opt/project-miner/status.json",
+  "log_file": "/opt/project-miner/miner.log",
+  "key_file": "/opt/fleet-dashboard/.telemetry-key",
+  "bind": "127.0.0.1",
+  "port": 10100,
+  "endpoint": "http://127.0.0.1:10100",
+  "report_seconds": 2,
+  "stale_seconds": 12,
+  "nodes": [
+    {
+      "id": "node-1",
+      "name": "服务器 1",
+      "ip": "127.0.0.1",
+      "gpu": "按实际 GPU 配置填写"
+    }
+  ]
+}
